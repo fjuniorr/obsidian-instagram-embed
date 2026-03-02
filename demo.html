@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instagram Embed Plugin – Demo</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: #1e1e1e;
+      color: #ddd;
+    }
+    h1 { color: #bb86fc; }
+    h2 { color: #aaa; margin-top: 2em; }
+    code {
+      background: #2d2d2d;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    pre {
+      background: #2d2d2d;
+      padding: 12px 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+    .embed-demo {
+      margin: 20px 0;
+      padding: 20px;
+      background: #262626;
+      border-radius: 8px;
+    }
+    .instagram-embed-container {
+      display: flex;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>📷 Obsidian Instagram Embed</h1>
+  <p>This plugin lets you embed Instagram posts in Obsidian with the external image syntax:</p>
+  <pre><code>![](https://www.instagram.com/p/CxOWiQNP2MO/)</code></pre>
+
+  <h2>Live Embed Demo</h2>
+  <p>Below is what the plugin renders — an Instagram embed blockquote hydrated by <code>embed.js</code>:</p>
+
+  <div class="embed-demo">
+    <div class="instagram-embed-container">
+      <blockquote
+        class="instagram-media"
+        data-instgrm-captioned
+        data-instgrm-permalink="https://www.instagram.com/p/CxOWiQNP2MO/"
+        data-instgrm-version="14"
+        style="
+          background: #fff;
+          border: 0;
+          border-radius: 3px;
+          box-shadow: 0 0 1px 0 rgba(0,0,0,0.5), 0 1px 10px 0 rgba(0,0,0,0.15);
+          margin: 1px;
+          max-width: 540px;
+          min-width: 326px;
+          padding: 0;
+          width: calc(100% - 2px);
+        "
+      >
+        <div style="padding: 16px">
+          <a href="https://www.instagram.com/p/CxOWiQNP2MO/"
+             style="background:#fff;line-height:0;padding:0;text-align:center;text-decoration:none;width:100%;display:block"
+             target="_blank" rel="noopener noreferrer">
+            <div style="display:flex;flex-direction:row;align-items:center">
+              <div style="background-color:#f4f4f4;border-radius:50%;height:40px;width:40px;margin-right:14px"></div>
+              <div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center">
+                <div style="background-color:#f4f4f4;border-radius:4px;height:14px;margin-bottom:6px;width:100px"></div>
+                <div style="background-color:#f4f4f4;border-radius:4px;height:14px;width:60px"></div>
+              </div>
+            </div>
+            <div style="padding:19% 0"></div>
+            <div style="padding-top:8px">
+              <div style="color:#3897f0;font-family:Arial,sans-serif;font-size:14px;font-weight:550;line-height:18px">
+                View this post on Instagram
+              </div>
+            </div>
+            <div style="padding:12.5% 0"></div>
+          </a>
+        </div>
+      </blockquote>
+    </div>
+  </div>
+
+  <h2>Supported Formats</h2>
+  <pre><code>![](https://www.instagram.com/p/CxOWiQNP2MO/)         ← Post
+![](https://www.instagram.com/reel/CxOWiQNP2MO/)      ← Reel
+![](https://instagram.com/p/CxOWiQNP2MO/)              ← Without www
+![](https://www.instagram.com/p/CxOWiQNP2MO/?utm=...)  ← With params</code></pre>
+
+  <script async src="https://www.instagram.com/embed.js"></script>
+</body>
+</html>

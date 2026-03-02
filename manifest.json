@@ -1,0 +1,9 @@
+{
+  "id": "instagram-embed",
+  "name": "Instagram Embed",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Embed Instagram posts using the external image markdown syntax: ![](https://www.instagram.com/p/POST_ID)",
+  "author": "exedev",
+  "isDesktopOnly": false
+}
