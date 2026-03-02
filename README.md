@@ -32,8 +32,8 @@ You can also add alt text which will be ignored by the embed:
 The plugin registers a Markdown post-processor that:
 
 1. Finds `<img>` elements whose `src` matches an Instagram post/reel URL
-2. Replaces them with an `instagram-media` blockquote (identical to [Hugo's instagram shortcode](https://gohugo.io/shortcodes/instagram/))
-3. Loads Instagram's official `embed.js` script to hydrate the blockquote into a full interactive embed
+2. Replaces them with a direct iframe pointing to Instagram's `/embed/captioned/` endpoint
+3. Auto-resizes the iframe to fit the content
 
 ## Installation
 
